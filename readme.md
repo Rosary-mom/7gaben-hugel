@@ -22,3 +22,7 @@ Wir kombinieren klassische biochemische Daten mit KI-Simulationen:
 * ✅ 1SCJ in py3Dmol als Kristallstruktur geladen (Subtilisin E, P04189); AlphaFold-DB-Modelle zu P04189 und P00780 über die Prediction-API eingebunden (pLDDT 91.25 / 91.19, Version derzeit v6).
 * ✅ Notebook `02_AlphaFold_Human_Proteins.ipynb` mit menschlichen Referenzstrukturen (P00367, P02452, P04406).
 * 🔄 Nächster Schritt: Massen-Import der historischen PDF-Daten via NotebookLM.
+
+## Publikation
+* Rosenkranz, U. A. E. (2026): *AlphaFold und Bio-Siegel-Forschung. Öffentliche Struktur-Vorhersagen als prüfbare Grundlage für Gesundheits- und Bio-Siegel-Forschung / AlphaFold and Organic-Label (Bio-Siegel) Research.* Rosary Health Working Paper, DE/EN. [academia.edu (Paper 181289479)](https://www.academia.edu/181289479/AlphaFold_und_Bio_Siegel_Forschung_%C3%96ffentliche_Struktur_Vorhersagen_als_pr%C3%BCfbare_Grundlage_f%C3%BCr_Gesundheits_und_Bio_Siegel_Forschung_AlphaFold_and_Organic_Label_Bio_Siegel_Research)
+* Die Notebooks dieses Repos (01, 02, 03) sind die Datengrundlage des Papiers. Strukturdaten: AlphaFold DB (EMBL-EBI), CC BY 4.0, Jumper et al. 2021.
